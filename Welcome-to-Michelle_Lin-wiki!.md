@@ -5,5 +5,6 @@ My name is Michelle Lin and I am currently a fourth year undergrad student in th
 Outside of school, I like photography and exploring. Still exploring Toronto after a few years here :)
 
 # Journals
+[Account Set Up](https://github.com/bcb420-2024/Michelle_Lin/wiki/Account-Set%E2%80%90Up) - a brief summary of the account set-up experience
 
 
