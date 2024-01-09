@@ -1,0 +1,9 @@
+Welcome to my wiki!
+
+# About Me
+My name is Michelle Lin and I am currently a fourth year undergrad student in the Bioinformatics and Computational Biology Specialist, Statistics Major and Computer Science Minor Programs of Study. Currently, I am working with Cove Neurosciences Inc as a software developer / data scientist working on time series electrophysiological data. I am also currently working with Dr. Alex Mariakakis' lab on developing ways to continuously monitor blood pressure through cuffless means.
+Outside of school, I like photography and exploring. Still exploring Toronto after a few years here :)
+
+# Journals
+
+
