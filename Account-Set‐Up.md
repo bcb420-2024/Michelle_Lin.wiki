@@ -13,7 +13,7 @@
 4. Docker Desktop for Windows was downloaded and installed from [Docker official website](https://www.docker.com/products/docker-desktop/). 
 5. Docker initial set up was tested as follows: 
 
-    5.1.  Navigated to the working directory and in here, the docker base image with tag `winter-2024` was pulled from [Ruth Isserlin's DockerHub](https://hub.docker.com/r/risserlin/bcb420-base-image) and a new container built using the following command: `docker run -e PASSWORD=changeit  -v $PWD:/home/rstudio/projects -p 8787:8787 risserlin/bcb420-base-image:winter2024`. 
+    5.1.  Navigated to the working directory and in here, the docker base image with tag `winter-2024` was pulled from [Ruth Isserlin's DockerHub](https://hub.docker.com/r/risserlin/bcb420-base-image) and a new container built using the following command: `docker run -e PASSWORD=changeit  -v ${PWD}:/home/rstudio/projects -p 8787:8787 risserlin/bcb420-base-image:winter2024`. 
 
     5.2. Logged onto `http://localhost:8787/` on web browser Google Chrome to connect to the Docker container.
 
