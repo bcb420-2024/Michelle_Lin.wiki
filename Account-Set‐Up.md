@@ -3,7 +3,7 @@
 1. To set up Github Repo and Github Wiki Page.
 2. To download and try Docker container
 
-**Estimated Time:** 2 hours
+**Estimated Time:** 2 hours\
 **Time Taken:** 2 hours
 
 # 2.0 Tasks Completed / Procedure
