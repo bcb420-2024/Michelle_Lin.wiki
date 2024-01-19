@@ -13,7 +13,7 @@
 4. In the new container, a R Notebook was created and code for the following tasks were implemented:- a 5*10 matrix containing random integers, the rows were labelled Gene 1 through 5 and the columns were labelled Cond1 through Cond5 and Ctrl1 through Ctrl5, in order. The average expression in Condition and Control were calculated and then the log fold-change between the Control Group and Condition Group was calculated.
 
 # 3.0 Notes
-- **DockerFile** : a textfile that contains instructions on the creation of a Docker Image
+- **DockerFile** : a textfile that contains instructions on the creation of a Docker Image\
 -- command: `DIRECTIVE argument`
 
 # 4.0 Reflection
