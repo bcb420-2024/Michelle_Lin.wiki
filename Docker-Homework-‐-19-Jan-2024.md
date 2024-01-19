@@ -15,10 +15,16 @@
 # 3.0 Notes
 - **DockerFile** : a textfile that contains instructions on the creation of a Docker Image\
 -- command: `DIRECTIVE argument`
+- To Build Docker Image: `docker build . -t <image name>`
 
 # 4.0 Reflection
 It was a bit difficult trying to navigate how to create building a Dockerfile and required some reading to better understand the Docker system. I will need to also review R. 
 
 # Resources Used
-Sundaray H. (2023) How to Build a Docker Image With Dockerfile From Scratch. https://kodekloud.com/blog/how-to-build-a-docker-image/
-BCB420: Base Image - https://hub.docker.com/r/risserlin/bcb420-base-image
+Boris Steipe, Ruth Isserlin (2023) BCB420 - Computational System Biology -Chapter8: https://bcb420-2024.github.io/R_basics/r-data-frames.html#data-frames 
+
+Sundaray H. (2023) How to Build a Docker Image With Dockerfile From Scratch. https://kodekloud.com/blog/how-to-build-a-docker-image/ 
+
+BCB420: Base Image - https://hub.docker.com/r/risserlin/bcb420-base-image 
+
+Ko Chiu Yu (2019) Technical Analysis With R https://bookdown.org/kochiuyu/Technical-Analysis-with-R/random-number.html
