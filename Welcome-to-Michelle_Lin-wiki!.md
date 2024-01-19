@@ -6,7 +6,7 @@ Outside of school, I like photography and exploring. Still exploring Toronto aft
 
 # Journals
 [Account Set Up](https://github.com/bcb420-2024/Michelle_Lin/wiki/Account-Set%E2%80%90Up) - a brief summary of the account set-up experience \
-[R Basics Notes](https://github.com/bcb420-2024/Michelle_Lin/wiki/R-Basic-Notes) 
-[Docker Homework Assignment - 19 Jan 2024](https://github.com/bcb420-2024/Michelle_Lin/wiki/Docker-Homework-%E2%80%90-19-Jan-2024)
+[R Basics Notes](https://github.com/bcb420-2024/Michelle_Lin/wiki/R-Basic-Notes) \
+[Docker Homework Assignment - 19 Jan 2024](https://github.com/bcb420-2024/Michelle_Lin/wiki/Docker-Homework-%E2%80%90-19-Jan-2024) - journal entry for creating a new Docker image and simple R analysis\ 
 
 
