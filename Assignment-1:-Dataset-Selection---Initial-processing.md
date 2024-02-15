@@ -7,9 +7,12 @@
 
 # 2.0 Tasks Completed / Procedure
 ## 2.1 Finding the dataset
-**What was done?:  ** I approached finding a dataset by look through the GEO datasets using key words I was interested in -
+**What was done?:** I approached finding a dataset by look through the GEO datasets using key words I was interested in -
 
-**Reflection : ** It was a bit difficult to find a dataset 
+**Reflection:** It was a bit difficult to find a dataset 
 
 ## 2.2 Cleaning the dataset and mapping to HUGO genes
-**What was done? : **
+**What was done?:**
+1. The dataset was first obtained from GEO through R geoquery
+2. Initial data exploration of the dataset was conducted
+3. The data was mapped to hugo and then normalisation was conducted
