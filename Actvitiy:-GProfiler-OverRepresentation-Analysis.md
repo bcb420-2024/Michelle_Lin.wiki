@@ -52,5 +52,6 @@ Perform a [g:Profiler](https://biit.cs.ut.ee/gprofiler/gost) Enrichment Analysis
 
 
 # Resources Used
-Voisin, G. B., Ruth Isserlin, Chaitra Sarathy, Veronique. (n.d.). Module 2 lab - g:Profiler | Pathway and Network Analysis of -Omics Data ( June 2023 ). In baderlab.github.io. Retrieved March 7, 2024, from https://baderlab.github.io/CBW_Pathways_2023/gprofiler-lab.html#gprofiler-lab
+Khashaba, M., Fawzy, M., Abdel-Aziz, A. et al. Subtyping of high grade serous ovarian carcinoma: histopathological and immunohistochemical approach. J Egypt Natl Canc Inst 34, 6 (2022). https://doi.org/10.1186/s43046-022-00104-9
 
+Voisin, G. B., Ruth Isserlin, Chaitra Sarathy, Veronique. (n.d.). Module 2 lab - g:Profiler | Pathway and Network Analysis of -Omics Data ( June 2023 ). In baderlab.github.io. Retrieved March 7, 2024, from https://baderlab.github.io/CBW_Pathways_2023/gprofiler-lab.html#gprofiler-lab
