@@ -8,7 +8,8 @@
 # 2.0 Tasks Completed / Procedure
 1. New docker image with GSEA was downloaded and loaded using : `docker run -e PASSWORD=changeit  -v ${PWD}:/home/rstudio/projects -p 8787:8787 risserlin/em_base_image` 
 2. Running the BaderLab Docker image, relevant libraries - RCurl was installed, the GSEA jar path was set. Other relevant parameters including working directory and output directory were set. 
-3. The relevant rank files and gmt files were downloaded. These were as follows: `[MesenvsImmuno_RNASeq_ranks.rnk](https://github.com/bcb420-2020/Student_Wiki/blob/master/MesenvsImmuno_RNASeq_ranks.rnk)` and `[https://download.baderlab.org/EM_Genesets/March_01_2024/Human/symbol/Human_GOBP_AllPathways_noPFOCR_no_GO_iea_March_01_2024_symbol.gmt](Human_GOBP_AllPathways_noPFOCR_no_GO_iea_March_01_2024_symbol.gmt)` respectively. 
+3. The relevant rank files and gmt files were downloaded. These were as follows: [MesenvsImmuno_RNASeq_ranks.rnk](https://github.com/bcb420-2020/Student_Wiki/blob/master/MesenvsImmuno_RNASeq_ranks.rnk) and 
+[Human_GOBP_AllPathways_noPFOCR_no_GO_iea_March_01_2024_symbol.gmt](https://download.baderlab.org/EM_Genesets/March_01_2024/Human/symbol/Human_GOBP_AllPathways_noPFOCR_no_GO_iea_March_01_2024_symbol.gmt) respectively. 
 4. GSEA was run using the following parameters: 
     - mesenchymal and immunoreactive ovarian cancer rank file
     - BaderLab Geneset collection from March 1, 2023 containing GO biological process, no IEA and pathways.
