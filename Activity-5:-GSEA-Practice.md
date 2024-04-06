@@ -3,7 +3,7 @@
 1. To conduct GSEA pre-ranked analysis on a ranked list comparing mesenchymal and immunoreactive ovarian cancer subtypes(mesenchymal genes have positive scores, immunoreactive have negative scores)
 
 **Estimated Time:** 1 hour
-**Time Taken:** 2 hours
+**Time Taken:** 2.5 hours
 
 # 2.0 Tasks Completed / Procedure
 1. New docker image with GSEA was downloaded and loaded using : `docker run -e PASSWORD=changeit  -v ${PWD}:/home/rstudio/projects -p 8787:8787 risserlin/em_base_image` 
@@ -43,16 +43,18 @@ What is the top gene associated with this geneset.
 
 ## Notes: 
 
-- Enrichment score values - the degree to which a gene set is overrepresented at the top or bottom of a ranked list of genes Positive values represent a gene set enrichment at the top of the ranked list and a negative ES value indicates gene set enrichment at the bottom of the ranked list.
+- **Enrichment score values** - the degree to which a gene set is overrepresented at the top or bottom of a ranked list of genes Positive values represent a gene set enrichment at the top of the ranked list and a negative ES value indicates gene set enrichment at the bottom of the ranked list.
 
-- leading edge subset - the members of the gene set that contributes the most to the ES. 
+- **leading edge subset** - the members of the gene set that contributes the most to the ES. 
     - in positive ES - members that appear before the peak score in the ranked list
     - in negative ES - members that appear after the peak score
 
-- top genes  - the genes with the largest normalised enrichment scores
+- **top genes**  - the genes with the largest normalised enrichment scores
 
+# 3.0 Reflection
+I realised that I am taking too long with assignments due to not really understanding the concepts that well or my need to grasp the tiny details of a topic. I think that is one con resulting in my slow pace but one benefit is that I am now able to better understand the topics a lot more.
 
-# 3.0 Resources Used
+# 4.0 Resources Used
 Isserlin, R. (n.d.). Chapter 5 Run GSEA from within R | Translate gmt file from human to another species. In risserlin.github.io. Retrieved April 6, 2024, from https://risserlin.github.io/CBW_pathways_workshop_R_notebooks/run-gsea-from-within-r.html
 
 GSEA User Guide. (n.d.). Www.gsea-Msigdb.org. Retrieved April 6, 2024, from https://www.gsea-msigdb.org/gsea/doc/GSEAUserGuideFrame.html#:~:text=Therefore%2C%20by%20default%2C%20GSEA%20ignores
