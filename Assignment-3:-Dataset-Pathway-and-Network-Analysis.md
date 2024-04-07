@@ -12,6 +12,7 @@
 
 ### Questions:
 1. What method was used? What gene sets were used?
+- The [Bader Lab Human_GOBP_AllPathways_noPFOCR_no_GO_iea_March_01_2024_symbol.gmt](https://download.baderlab.org/EM_Genesets/March_01_2024/Human/symbol/Human_GOBP_AllPathways_noPFOCR_no_GO_iea_March_01_2024_symbol.gmt) was chosen to be used for this study. This dataset does not contain PFOCR, GO and IEA.
 2. Summarise the enrichment results.
 3. How do these results compare to the results from the thresholded analysis? Compare qualitatively. Is it a straight-forward comparison? Why or why not?
 
