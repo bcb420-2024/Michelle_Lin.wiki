@@ -45,4 +45,6 @@ This however, as mentioned in Assignment 2, differed compared to the paper’s w
 
 2. Is there evidence from past publications to support some of the results seen?
 
-
+## Reflection:
+This assignment was a bit time consuming but I think it is an issue on time management on my end for this project. However, I did learn a lot about gene enrichment analysis and the different ways that it can be conducted. It was overall pretty interesting to see that the results were similar for both the GProfiler analysis and the GSEA analysis. 
+Unfortunately, I did not have much time to work a great deal on this assignment due to being unwell but I hope in the future that I will have an opportunity to conduct a similar analysis as this as well. It was overall an interesting course and project and I learnt a great deal about the bioinformatic analysis pipeline.
